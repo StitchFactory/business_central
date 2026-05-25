@@ -1,0 +1,5 @@
+# AL package symbols (downloaded, not source)
+.alpackages/
+
+# Claude Code memory
+.claude/
